@@ -1,19 +1,19 @@
-name: 01- ðŸ’¾ You tube Downloader
+name: 01-You tube Downloader
 
 on:
   workflow_dispatch:
     inputs:
       youtube_urls:
-        description: 'ðŸ”— YouTube video URL(s) â€” separate multiple URLs with spaces'
+        description: 'YouTube video URL(s) separate multiple URLs with spaces'
         required: true
         type: string
       download_subtitles:
-        description: 'ðŸ“ Download subtitles (English & Persian)'
+        description: 'Download subtitles (English & Persian)'
         required: false
         default: false
         type: boolean
       quality:
-        description: 'ðŸŽ¬ Video quality'
+        description: 'Video quality'
         required: false
         default: 'best'
         type: choice
@@ -26,7 +26,7 @@ on:
           - 480
           - audio
       password:
-        description: 'ðŸ”’ Password for zip files (optional)'
+        description: 'Password for zip files (optional)'
         required: false
         default: ''
         type: string
